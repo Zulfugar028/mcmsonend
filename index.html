@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mcm.az</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="header_menu">
+            <div class="header_content_menu">
+                <a href="index.html" class="logo">
+                    <img src="img/logo.png" alt="">
+                </a>
+
+                <nav class="nav">
+                    <div class="openMenu" onclick="toggleMenu()">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+
+                    <div class="exit" onclick="toggleMenu()">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                    <ul class="nav_list">
+                        <li class="nav_item">
+                            <a href="services.html">Our Services</a>
+                        </li>
+                        <li class="nav_item">
+                            <a href="about.html">About Us</a>
+                        </li>
+                        <li class="nav_item">
+                            <a href="industries.html">Industries We Serve</a>
+                        </li>
+                        <!-- <li class="nav_item">
+                            <a href="#">Solutions & Projects <i class="fa-solid fa-chevron-down"></i></a>
+                            <div class="menu_down">
+                                <ul>
+                                    <li><a href="#">Option 1</a></li>
+                                    <li><a href="#">Option 2</a></li>
+                                    <li><a href="#">Option 3</a></li>
+                                    <li><a href="#">Option 4</a></li>
+                                    <li><a href="#">Option 5</a></li>
+                                </ul>
+                            </div>
+                        </li> -->
+                        <li class="nav_item">
+                            <a href="partners.html">Partners & Certifications <i
+                                    class="fa-solid fa-chevron-down"></i></a>
+                        </li>
+
+                        <li class="nav_item">
+                            <a href="contact.html">Contact <i class="fa-solid fa-chevron-down"></i></a>
+                        </li>
+                    </ul>
+
+                </nav>
+
+                <div class="language-wrapper">
+                    <div class="language-option active" onclick="setLanguage(this, 'az')">AZ</div>
+                    <div class="language-option" onclick="setLanguage(this, 'ru')">RU</div>
+                    <div class="language-option" onclick="setLanguage(this, 'en')">EN</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="slider">
+            <div class="slider_img">
+                <img src="img/pexels-googledeepmind-17483868.jpg" alt="">
+            </div>
+            <div class="container">
+                <div class="slider_content">
+                    <h1 data-translate="welcome">Welcome to MCM</h1>
+                    <p data-translate="heroDesc">Step into Acer’s AI-powered future—where barriers break and technology transforms the way we
+                        live, work, and play.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="comment_title autoShow">
+                <h1 data-translate="whoweare">Who we are</h1>
+            </div>
+            <section class="main_item">
+
+                <div class="main_text">
+                    <h1>Header Title</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat sequi explicabo delectus.</p>
+                    <div class="main_button">
+                        <button type="button">Get Started</button>
+                        <button type="button">Watch Now</button>
+                    </div>
+                </div>
+                <div class="main_img">
+                    <img src="img/itimage.jpg" alt="IT related banner">
+                </div>
+            </section>
+
+            <!-- <section class="brand_wrapper">
+
+                <div class="brand_list_text autoShow">
+                    <h1>Our Sponsours</h1>
+                </div>
+                <ul class="brand_list">
+                    <li><img src="img/brandimg1.svg" alt="Brand 1"></li>
+                    <li><img src="img/brandimg2.svg" alt="Brand 2"></li>
+                    <li><img src="img/brandimg3.svg" alt="Brand 3"></li>
+                    <li><img src="img/brandimg4.webp" alt="Brand 4"></li>
+                    <li><img src="img/brandimg5.svg" alt="Brand 5"></li>
+                </ul>
+            </section> -->
+
+            <section class="main_item reverse">
+                <div class="main_img">
+                    <img src="img/itimage.jpg" alt="Second IT image" class="imageReveal">
+                </div>
+                <div class="main_text">
+                    <h1>Second Section</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat sequi explicabo delectus.</p>
+                    <div class="main_button">
+                        <button type="button">Get Started</button>
+                        <button type="button">Watch Now</button>
+                    </div>
+                </div>
+            </section>
+
+
+        </div>
+        <section class="how_works">
+            <div class="how_works_block">
+                <div class="how_works_img">
+                    <img src="img/coding.jpg" alt="coding">
+                </div>
+                <div class="how_works_text">
+                    <h1>Step 1</h1>
+                    <p>Step description text goes here.</p>
+                </div>
+            </div>
+            <div class="how_works_block">
+                <div class="how_works_img">
+                    <img src="img/photo2.jpg" alt="photo">
+                </div>
+                <div class="how_works_text">
+                    <h1>Step 2</h1>
+                    <p>Step description text goes here.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="main_code_all">
+                <div class="container">
+                    <div class="main_code">
+                        <div class="main_column_menus">
+                            <div class="main_column_menus_img">
+                                <img src="img/code.webp" alt="" class="imageReveal">
+                            </div>
+                            <div class="main_code_all_text">
+                                <h1>Code when you need it, UI when you don't</h1>
+                                <p>Other tools limit you to either a visual building experience, or code. With n8n, you
+                                    get the best of both worlds.</p>
+                            </div>
+                        </div>
+
+                        <div class="main_column_menus">
+                            <div class="main_column_menus_img">
+                                <img src="img/code.webp" alt="" class="imageReveal">
+                            </div>
+                            <div class="main_code_all_text">
+                                <h1>Code when you need it, UI when you don't</h1>
+                                <p>Other tools limit you to either a visual building experience, or code. With n8n, you
+                                    get the best of both worlds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="comment_title autoShow">
+                    <h1>Our Portfolio</h1>
+                </div>
+                <div class="our_portfolio">
+                    <div class="portfolio">
+                        <div class="portfolio_item">
+                            <div class="portfolio_text">
+                                <div class="portfolio_icon">
+                                    <i class="fa-solid fa-database"></i>
+                                </div>
+                                <h1>AI & Data</h1>
+                                <p>Convert data into deeper insights & impactful actions by leveraging the most modern
+                                    AI technologies</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio">
+                        <div class="portfolio_item">
+                            <div class="portfolio_text">
+                                <div class="portfolio_icon">
+                                    <i class="fa-solid fa-cloud"></i>
+                                </div>
+                                <h1>Cloud Solutions</h1>
+                                <p>From strategy to maintenance: The full range of services for a comfortable journey
+                                    through cloud. </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio">
+                        <div class="portfolio_item">
+                            <div class="portfolio_text">
+                                <div class="portfolio_icon">
+                                    <i class="fa-solid fa-user-shield"></i>
+                                </div>
+                                <h1>Cyber security</h1>
+                                <p>A comprehensive portfolio of services: from assessment to compliance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio">
+                        <div class="portfolio_item">
+                            <div class="portfolio_text">
+                                <div class="portfolio_icon">
+                                    <i class="fa-brands fa-windows"></i>
+                                </div>
+                                <h1>Microsoft Solutions</h1>
+                                <p>Noventiq is a leading partner of Microsoft.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="our_partners">
+                <div class="comment_title autoShow">
+                    <h1>Our Partners</h1>
+                    <a href="partners.html">
+                        <button class="partner_button">See All</button>
+                    </a>
+                </div>
+                <div class="container">
+                    <div class="our_partners_item">
+                        <div class="our_partners_img">
+                            <a href="https://www.microsoft.com/">
+                                <img src="img/mictosoft.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.acer.com/">
+                                <img src="img/acer.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.adobe.com">
+                                <img src="img/adobe.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.apple.com">
+                                <img src="img/apple.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.aws.amazon.com">
+                                <img src="img/aws.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.cisco.com">
+                                <img src="img/cisco.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.checkpoint.com/">
+                                <img src="img/checkpoint.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.dell.com">
+                                <img src="img/dell.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https:/cloud.google.com">
+                                <img src="img/googlecloud.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.hp.com">
+                                <img src="img/hp.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.hpe.com">
+                                <img src="img/hpenter.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.lenovo.com">
+                                <img src="img/lenovo.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.oracle.com">
+                                <img src="img/oracle.png" alt="">
+                            </a>
+                        </div>
+                        <div class="our_partners_img">
+                            <a href="https://www.vmware.com">
+                                <img src="img/vmware.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="comment_title autoShow">
+                    <h1>News</h1>
+                </div>
+                <div class="news">
+                    <div class="news_items">
+                        <div class="news_images">
+                            <img src="img/news1.png" alt="">
+                        </div>
+                        <div class="news_texts">
+                            <h1>News</h1>
+                            <p>Noventiq Vietnam Earns ISO/IEC 27001:2022 & ISO 9001:2015 Certifications</p>
+                            <span>20/06/2025</span>
+                        </div>
+                    </div>
+                    <div class="news_items">
+                        <div class="news_images">
+                            <img src="img/news2.png" alt="">
+                        </div>
+                        <div class="news_texts">
+                            <h1>News</h1>
+                            <p>Noventiq & AWS Partners with MoIAT to Accelerate Industrial Digital Transformation in the
+                                UAE</p>
+                            <span>20/06/2025</span>
+                        </div>
+                    </div>
+                    <div class="news_items">
+                        <div class="news_images">
+                            <img src="img/news3.png" alt="">
+                        </div>
+                        <div class="news_texts">
+                            <h1>News</h1>
+                            <p>Noventiq Vietnam Earns ISO/IEC 27001:2022 & ISO 9001:2015 Certifications</p>
+                            <span>20/06/2025</span>
+                        </div>
+                    </div>
+                    <div class="news_items">
+                        <div class="news_images">
+                            <img src="img/news4.png" alt="">
+                        </div>
+                        <div class="news_texts">
+                            <h1>News</h1>
+                            <p>Noventiq Vietnam Earns ISO/IEC 27001:2022 & ISO 9001:2015 Certifications</p>
+                            <span>20/06/2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="help">
+                    <div class="help_item">
+                        <div class="help_img">
+                            <img src="img/help.jpg" alt="">
+                        </div>
+                        <div class="help_text">
+                            <p>
+                                Help our customers achieve more. Grow professionally.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="widgets_row">
+            <div class="container">
+                <div class="footer_widgets">
+                    <div class="brand_info">
+                        <div class="footer_logo">
+                            <a href="#">
+                                LOGO
+                            </a>
+                        </div>
+                        <div class="footer_desc">
+                            <p>Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus
+                                vel facilisis in termapol.</p>
+                        </div>
+                        <div class="footer_contact">
+                            <p>(+800) 1234 5678 90 info@example.com</p>
+                        </div>
+                        <div class="social_media">
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                        </div>
+                        <div class="creator">
+                            <h1>By <a href="#"></a>Neon Agency</h1>
+                        </div>
+                    </div>
+                    <div class="widgets_nav_menu">
+                        <h4>Information</h4>
+                        <div class="menu_list">
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Returns Policy</a></li>
+                                <li><a href="#">Shipping Policy</a></li>
+                                <li><a href="#">Dropshipping</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="widgets_nav_menu">
+                        <h4>Information</h4>
+                        <div class="menu_list">
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Returns Policy</a></li>
+                                <li><a href="#">Shipping Policy</a></li>
+                                <li><a href="#">Dropshipping</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="widgets_nav_menu">
+                        <h4>Information</h4>
+                        <div class="menu_list">
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Returns Policy</a></li>
+                                <li><a href="#">Shipping Policy</a></li>
+                                <li><a href="#">Dropshipping</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="app.js"></script>
+    <script src="lang.js"></script>
+</body>
+
+</html>
